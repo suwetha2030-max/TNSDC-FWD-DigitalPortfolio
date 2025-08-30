@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Digital Portfolio - Suwetha S</title>
+
+  <style>
+
+    body {
+
+      margin: 0;
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+      background: black;
+
+      color: white;
+
+      text-align: center;
+
+      overflow-x: hidden;
+
+    }
+
+    /* Background glowing animation */
+
+    .background {
+
+      position: fixed;
+
+      top: 0;
+
+      left: 0;
+
+      width: 100%;
+
+      height: 100%;
+
+      z-index: -1;
+
+      overflow: hidden;
+
+    }
+
+    .circle {
+
+      position: absolute;
+
+      border-radius: 50%;
+
+      background: radial-gradient(circle, rgba(0,255,255,0.4), transparent);
+
+      animation: move 20s linear infinite;
+
+    }
+
+    .circle:nth-child(1) { width: 200px; height: 200px; top: 10%; left: 15%; }
+
+    .circle:nth-child(2) { width: 300px; height: 300px; top: 50%; left: 70%; }
+
+    .circle:nth-child(3) { width: 250px; height: 250px; top: 70%; left: 20%; }
+
+    @keyframes move {
+
+      from { transform: translateY(0); }
+
+      to { transform: translateY(-100vh); }
+
+    }
+
+    h1 {
+
+      font-size: 2.5rem;
+
+      background: linear-gradient(90deg, #ff00ff, #00ffff);
+
+      -webkit-background-clip: text;
+
+      -webkit-text-fill-color: transparent;
+
+      margin-top: 20px;
+
+    }
+
+    .profile img {
+
+      width: 220px;
+
+      height: 220px;
+
+      object-fit: cover;   /* crop neatly */
+
+      border-radius: 50%;  /* circle shape */
+
+      border: 3px solid cyan;
+
+      box-shadow: 0 0 20px cyan;
+
+      margin-top: 20px;
+
+    }
+
+    .btn {
+
+      display: inline-block;
+
+      margin-top: 15px;
+
+      padding: 10px 20px;
+
+      border: 2px solid cyan;
+
+      border-radius: 25px;
+
+      color: cyan;
+
+      font-size: 1rem;
+
+      text-decoration: none;
+
+      transition: all 0.3s ease-in-out;
+
+    }
+
+    .btn:hover {
+
+      background: cyan;
+
+      color: black;
+
+      box-shadow: 0 0 20px cyan;
+
+    }
+
+    section {
+
+      margin: 50px auto;
+
+      padding: 20px;
+
+      max-width: 800px;
+
+      border: 1px solid #00ffff;
+
+      border-radius: 20px;
+
+      box-shadow: 0 0 20px #00ffff;
+
+    }
+
+    h2 {
+
+      color: #00ffff;
+
+      margin-bottom: 15px;
+
+    }
+
+    footer {
+
+      margin-top: 40px;
+
+      padding: 10px;
+
+      border-top: 1px solid cyan;
+
+      font-size: 0.9rem;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Background glowing circles -->
+
+  <div class="background">
+
+    <div class="circle"></div>
+
+    <div class="circle"></div>
+
+    <div class="circle"></div>
+
+  </div>
+
+  <h1>Hello, I'm Suwetha.S</h1>
+
+  <div class="profile">
+
+    <img src="https://i.postimg.cc/RFC8LrcK/Snapchat-2107270612.jpg" alt="Suwetha">
+
+    <br>
+
+    <a href="#projects" class="btn">View My Work</a>
+
+  </div>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>I am passionate about technology and creativity.<br>Always eager to learn and grow in the digital world.</p>
+
+  </section>
+
+  <section id="projects">
+
+    <h2>My Project</h2>
+
+    <p><strong>Digital Portfolio</strong> – A creative personal portfolio showcasing my skills, passion, and contact details.</p>
+
+  </section>
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <p>💻 HTML, CSS, JavaScript<br>📊 Statistics & Problem Solving<br>🎨 Creative Thinking</p>
+
+  </section>
+
+  <section id="education">
+
+    <h2>Education</h2>
+
+    <p>B.Sc. Computer Science – University of Madras</p>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: suwetha2030@gmail.com<br>Phone: +91 98765 43210</p>
+
+  </section>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
